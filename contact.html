@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<!-- Developer: Sencer Coruk - https://sencercoruk.github.io/Sencer/ -->
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, maximum-scale=5.0">
+    <meta name="description" content="Kodak Tekstil ile iletişime geçin. Kayseri merkezli tekstil imalat ve toptan satış firması.">
+    <title>İletişim - Kodak Tekstil</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <img src="logo4.png" alt="Kodak Tekstil Logo" class="loader-logo">
+            <div class="loader-text">KODAK TEKSTİL</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Ana navigasyon">
+        <div class="container">
+            <div class="nav-container">
+                <a href="index.html" class="nav-brand" aria-label="Kodak Tekstil Ana Sayfa">
+                    <img src="solüst.png" alt="Kodak Tekstil" class="nav-brand-logo-left">
+                    <span class="brand-text">KODAK TEKSTİL</span>
+                </a>
+                
+                <ul class="nav-menu" role="menubar">
+                    <li role="none">
+                        <a href="index.html" class="nav-link" role="menuitem">Ana Sayfa</a>
+                    </li>
+                    <li role="none">
+                        <a href="about.html" class="nav-link" role="menuitem">Hakkımızda</a>
+                    </li>
+                    <li role="none">
+                        <a href="#contact" class="nav-link active" role="menuitem" aria-current="page">İletişim</a>
+                    </li>
+                </ul>
+                
+                <button class="nav-toggle" aria-label="Menüyü aç/kapat" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="contact">
+        <!-- Contact Header -->
+        <section class="hero" aria-labelledby="contact-heading">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 id="contact-heading">İletişime Geçin</h1>
+                        <p>Size nasıl yardımcı olabileceğimizi öğrenmek için bizimle iletişime geçin. Sorularınızı yanıtlamak ve tekliflerinizi değerlendirmek için buradayız.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Info -->
+        <section class="contact-section" aria-labelledby="contact-info-heading">
+            <div class="container">
+                <div class="contact-grid">
+                    <!-- Contact Information -->
+                    <div class="contact-info-section contact-card">
+                        <div class="contact-card">
+                            <h3 id="contact-info-heading">İletişim Bilgileri</h3>
+                            
+                            <div class="contact-detail">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope" aria-hidden="true"></i>
+                                </div>
+                                <div class="contact-content">
+                                    <h4>E-posta</h4>
+                                    <p><a href="mailto:kodaktekstil@gmail.com">kodaktekstil@gmail.com</a></p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail">
+                                <div class="contact-icon">
+                                    <i class="fas fa-phone" aria-hidden="true"></i>
+                                </div>
+                                <div class="contact-content">
+                                    <h4>Telefon</h4>
+                                    <p><a href="tel:+905078681969">+90 507 868 19 69</a></p>
+                                    <small>Pazartesi - Cumartesi: 09:00 - 18:00</small>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail">
+                                <div class="contact-icon">
+                                    <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                                </div>
+                                <div class="contact-content">
+                                    <h4>Adres</h4>
+                                    <p>Gülük Mah. Yunus Emre Cad. B/6</p>
+                                    <p>Melikgazi Tekstil ve Toptancılar Çarşısı</p>
+                                    <p>Melikgazi, Kayseri</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Social Media Links -->
+                            <div class="social-links-contact">
+                                <h4>Sosyal Medya</h4>
+                                <div class="social-buttons">
+                                    <a href="https://www.instagram.com/kodaktekstil" 
+                                       class="social-btn instagram" 
+                                       target="_blank" 
+                                       rel="noopener"
+                                       aria-label="Instagram hesabımızı ziyaret edin">
+                                        <i class="fab fa-instagram" aria-hidden="true"></i>
+                                    </a>
+                                    <a href="https://www.facebook.com/Kodaktekstil" 
+                                       class="social-btn facebook" 
+                                       target="_blank" 
+                                       rel="noopener"
+                                       aria-label="Facebook sayfamızı ziyaret edin">
+                                        <i class="fab fa-facebook" aria-hidden="true"></i>
+                                    </a>
+                                    <a href="https://wa.me/905078681969" 
+                                       class="social-btn whatsapp" 
+                                       target="_blank" 
+                                       rel="noopener"
+                                       aria-label="WhatsApp üzerinden mesaj gönderin">
+                                        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                                    </a>
+                                    <a href="mailto:kodaktekstil@gmail.com" 
+                                       class="social-btn email"
+                                       aria-label="E-posta gönderin">
+                                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Kodak Tekstil</h4>
+                    <p>Kaliteli tekstil ürünlerinde imalat ve toptan satış alanında uzman firmamız, müşteri memnuniyetini önceleyerek sektördeki yerini sağlamlaştırmıştır.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Hızlı Linkler</h4>
+                    <ul>
+                        <li><a href="index.html">Ana Sayfa</a></li>
+                        <li><a href="about.html">Hakkımızda</a></li>
+                        <li><a href="#contact">İletişim</a></li>
+                        <li><a href="privacy-policy.html">KVKK & Gizlilik</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>İletişim</h4>
+                    <ul>
+                        <li>Gülük Mah. Yunus Emre Cad. B/6</li>
+                        <li>Melikgazi, Kayseri</li>
+                        <li><a href="tel:+905078681969">+90 507 868 19 69</a></li>
+                        <li><a href="mailto:kodaktekstil@gmail.com">kodaktekstil@gmail.com</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Çalışma Saatleri</h4>
+                    <ul>
+                        <li>Pazartesi - Cumartesi</li>
+                        <li>09:00 - 18:00</li>
+                        <li>Pazar: Kapalı</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Kodak Tekstil. Tüm hakları saklıdır. | <a href="privacy-policy.html">KVKK & Gizlilik Politikası</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CSS for Contact Page Specific Styles -->
+    <style>
+        
+        /* Contact Details */
+        .contact-detail {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            padding: 1.5rem 0;
+            border-bottom: 1px solid var(--greige-100);
+        }
+        
+        .contact-detail:last-child {
+            border-bottom: none;
+        }
+        
+        .contact-icon {
+            width: 48px;
+            height: 48px;
+            background: var(--accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        
+        .contact-icon i {
+            color: var(--white);
+            font-size: 1.25rem;
+        }
+        
+        .contact-content h4 {
+            color: var(--ink);
+            margin-bottom: 0.5rem;
+            font-size: 1.125rem;
+        }
+        
+        .contact-content p {
+            color: var(--metal);
+            margin-bottom: 0.25rem;
+        }
+        
+        .contact-content a {
+            color: var(--accent);
+            transition: var(--transition);
+        }
+        
+        .contact-content a:hover {
+            color: var(--ink);
+        }
+        
+        .contact-content small {
+            color: var(--metal);
+            font-size: 0.875rem;
+        }
+        
+        /* Social Links */
+        .social-links-contact {
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid var(--greige-100);
+        }
+        
+        .social-links-contact h4 {
+            color: var(--accent);
+            margin-bottom: 1rem;
+            font-size: 1.125rem;
+        }
+        
+        .social-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        
+        .social-btn {
+            width: 48px;
+            height: 48px;
+            background: var(--greige-100);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: var(--metal);
+            transition: var(--transition);
+        }
+        
+        .social-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .social-btn.instagram:hover {
+            background: #E4405F;
+            color: white;
+        }
+        
+        .social-btn.facebook:hover {
+            background: #1877F2;
+            color: white;
+        }
+        
+        .social-btn.whatsapp:hover {
+            background: #25D366;
+            color: white;
+        }
+        
+        .social-btn.email:hover {
+            background: var(--accent);
+            color: white;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .contact-card {
+                padding: 1.5rem;
+            }
+            
+            .social-buttons {
+                justify-content: center;
+            }
+            
+            .social-btn {
+                width: 44px;
+                height: 44px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .hero {
+                padding: 2rem 0;
+            }
+            
+            .hero-text h1 {
+                font-size: clamp(22px, 5vw, 28px);
+            }
+            
+            .hero-text p {
+                font-size: clamp(14px, 3vw, 16px);
+            }
+            
+            .contact-section {
+                padding: 2rem 0;
+            }
+            
+            .contact-card {
+                padding: 1.25rem;
+            }
+            
+            .contact-detail {
+                padding: 1rem 0;
+            }
+            
+            .contact-icon {
+                width: 40px;
+                height: 40px;
+            }
+            
+            .contact-content h4 {
+                font-size: 1rem;
+            }
+            
+            .contact-content p {
+                font-size: 0.875rem;
+            }
+            
+            .social-links-contact {
+                margin-top: 1.5rem;
+                padding-top: 1.5rem;
+            }
+            
+            .social-btn {
+                width: 40px;
+                height: 40px;
+            }
+        }
+        
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
